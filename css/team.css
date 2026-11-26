@@ -1,0 +1,43 @@
+.team {
+  background: #f4f4fd;
+  padding: 120px 0;
+}
+.team-title {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.11111;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+  margin-bottom: 72px;
+}
+.team-list {
+  display: flex;
+  gap: 24px;
+  flex-direction: row;
+}
+.team-item {
+  background: #fff;
+  border-radius: 0 0 4px 4px;
+}
+.team-img {
+  display: block;
+}
+.team-subtitle {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
+.team-descr {
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+}
+.team-container {
+  padding: 32px 16px;
+}
