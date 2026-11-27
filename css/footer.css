@@ -36,7 +36,7 @@
   width: 40px;
   height: 40px;
   background-color: #4d5ae5;
-  color: #ffff;
+  color: #f4f4fd;
   transition: background-color 250ms ease-in-out;
 }
 .footer-link:hover,
