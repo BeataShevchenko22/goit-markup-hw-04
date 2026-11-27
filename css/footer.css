@@ -48,3 +48,14 @@
 .footer-list {
   display: flex;
 }
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  width: 1158px;
+  margin: 0 auto;
+  padding: 0px 15px;
+}
+.logo-footer-container {
+  margin-right: 120px;
+}
